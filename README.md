@@ -44,6 +44,6 @@ java Main
 
 - Java
 
-## Autor
+## Autores
 
-Brunno Alves de Campos
+Brunno Alves de Campos, Cauã Oliveira Prado, Daniel Augusto
